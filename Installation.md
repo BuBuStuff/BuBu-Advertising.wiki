@@ -1,7 +1,7 @@
 
 ### Download the Latest Release
 
-[https://github.com/BuBuStuff/BuBu-Advertising/releases](https://github.com/BuBuStuff/BuBu-Advertising/releases){:target="_blank"}
+[https://github.com/BuBuStuff/BuBu-Advertising/releases](https://github.com/BuBuStuff/BuBu-Advertising/releases)
 
 ### Extract Files into a Folder
 
