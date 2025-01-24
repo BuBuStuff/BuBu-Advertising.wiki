@@ -1,5 +1,4 @@
 # BuBu Advertizing 
-##### Non-commercial advertizing  
 &nbsp;
 ### Features
 
