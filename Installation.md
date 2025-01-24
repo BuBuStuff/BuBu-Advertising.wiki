@@ -12,4 +12,4 @@ You'd usually do this by right-clicking the compressed file and selecting "Extra
 
 Copy the folder into the root directory of your site, usually located at ```protocol:domain/``` (```http://www.example.com/```).
 
-Next: [Creating Ads]()
+Next: [Creating Ads](creating-ads)
