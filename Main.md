@@ -1,5 +1,5 @@
 # BuBu Advertizing 
-&nbsp;
+
 ### Features
 
 ##### Quick and Easy Implementation
