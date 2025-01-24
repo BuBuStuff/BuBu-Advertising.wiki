@@ -19,11 +19,10 @@
 - Completely open-source
 - Credit is required only as a footnote
 
-### Documentation
-
-
 ### License
 
 Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA)
+
+Next: Installation
 
    [repo]: <https://github.com/BuBuStuff/BuBu-Advertising>
