@@ -23,6 +23,6 @@
 
 Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA)
 
-Next: Installation
+Next: [Installation](installation)
 
    [repo]: <https://github.com/BuBuStuff/BuBu-Advertising>
