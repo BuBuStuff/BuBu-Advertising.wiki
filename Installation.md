@@ -1,11 +1,11 @@
 
 ### Download the Latest Release
 
-[https://github.com/BuBuStuff/BuBu-Advertizing/releases](https://github.com/BuBuStuff/BuBu-Advertizing/releases)
+[https://github.com/BuBuStuff/BuBu-Advertising/releases](https://github.com/BuBuStuff/BuBu-Advertising/releases)
 
 ### Extract Files into a Folder
 
-You'd usually do this by right-clicking the compressed file and selecting "Extract All". This differs by your operating system. Name the folder ```BuBu Advertizing```.
+You'd usually do this by right-clicking the compressed file and selecting "Extract All". This differs by your operating system. Name the folder ```BuBu-Advertising```.
 
 ### Place Folder into Root Directory
 
