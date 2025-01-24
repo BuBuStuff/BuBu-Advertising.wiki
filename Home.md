@@ -9,7 +9,6 @@
 
 ##### Completely Customizable
 - Upload your own ad images
-- Flexible Ad Sizes
 - Custom error message for unsupported browsers
 
 ##### Non-Commercial and Non-Profit  
