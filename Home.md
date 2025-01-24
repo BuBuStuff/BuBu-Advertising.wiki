@@ -26,4 +26,4 @@
 
 Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA)
 
-   [repo]: <https://github.com/BuBuStuff/BuBu-Advertizing>
+   [repo]: <https://github.com/BuBuStuff/BuBu-Advertising>
