@@ -1,4 +1,4 @@
-# BuBu Advertizing 
+# BuBu Advertising 
 
 ### Features
 
@@ -13,7 +13,7 @@
 - Custom error message for unsupported browsers
 
 ##### Non-Commercial and Non-Profit  
-- Simple advertizing within your own site
+- Simple advertising within your own site
 - No distracting flashy adverts
 - Better user experience
 - Completely open-source
