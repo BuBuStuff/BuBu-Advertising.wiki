@@ -16,4 +16,4 @@ Design your ads according to these dimensions. Do not go under or over these siz
 |  |  |
 |  |  |
 
-Next: [Uploading Your Ads](uploading-your-ads
+Next: [Uploading Your Ads](uploading-your-ads)
