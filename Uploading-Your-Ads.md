@@ -16,7 +16,8 @@ Copy the image into the relevant folder according to its type:
 ### Associating the Image with a Link
 
 1. Open the script at ```scripts/asc.js```.
-2. Add the following line of code into the relevant array including the image type in its name: ```
+2. Add the following line of code into the relevant array including the image type in its name: 
+```
 {image: "image.png", url: 
 "https://www.example.com"},
 ```.
