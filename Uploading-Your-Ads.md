@@ -16,7 +16,10 @@ Copy the image into the relevant folder according to its type:
 ### Associating the Image with a Link
 
 1. Open the script at ```scripts/asc.js```.
-2. Add the following line of code into the relevant array including the image type in its name: ```{image: "image.png", url: "https://www.example.com"},```.
+2. Add the following line of code into the relevant array including the image type in its name: ```
+{image: "image.png", url: 
+"https://www.example.com"},
+```.
 3. Replace "image" with the name of the newly added image file and replace the example URL with the URL you want the ad to link to. You can use fthe ```javascript:``` URL protocol to run JavaScript when the ad is clicked.
 
 The rest will be done automatically.
