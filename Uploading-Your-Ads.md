@@ -20,7 +20,7 @@ Copy the image into the relevant folder according to its type:
 ```
 {image: "image.png", url: 
 "https://www.example.com"},
-```.
+```
 3. Replace "image" with the name of the newly added image file and replace the example URL with the URL you want the ad to link to. You can use fthe ```javascript:``` URL protocol to run JavaScript when the ad is clicked.
 
 The rest will be done automatically.
