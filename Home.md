@@ -20,7 +20,7 @@
 
 ### License
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA)
+[READ LICENSE]
 
 Next: [Installation](installation)
 
