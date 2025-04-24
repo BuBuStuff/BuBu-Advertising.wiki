@@ -1,6 +1,6 @@
 ## Pages
 
-### [Home](/)
+### [Home](/BuBuStuff/BuBu-Advertising/wiki)
 
 ### [Installation](installation)
 
