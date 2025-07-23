@@ -13,7 +13,7 @@ Copy the image into the relevant folder according to its type:
 | Banner | media/banner |
 | Large Box | media/large_box |
 
-### Associating the Image with a Link
+### Assigning Images with a URL or Script
 
 1. Open the script at ```scripts/asc.js```.
 2. Add the following line of code into the relevant array including the image type in its name: 
