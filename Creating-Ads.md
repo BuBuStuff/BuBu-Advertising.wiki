@@ -1,7 +1,7 @@
 
 ### Designing Your Ads
 
-Use [this guide](https://support.google.com/google-ads/answer/9823397) to design your ads. We recommend using Adobe InDesign (if possible) to design your ads, but ultimately it's up to you.
+Use [this guide](https://support.google.com/google-ads/answer/9823397) to design your ads. We recommend using Adobe InDesign (if possible) to design your ads, but it doesn't affect the program as long as the dimensions are correct.
 
 ### Dimensions
 
