@@ -18,6 +18,9 @@
 - Completely open-source
 - Credit is required only as a footnote
 
+##### Undetected by Ad-Blockers
+- Its lack of excessive trackers hide it from ad-blockers
+
 ### License
 
 [READ LICENSE]
